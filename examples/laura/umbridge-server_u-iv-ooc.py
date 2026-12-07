@@ -1,4 +1,4 @@
-# first, run the server as: python3 umbridge-server-ooc.py
+# first, run the server as: python3 umbridge-server_u-iv-ooc.py
 
 import umbridge
 import sys
@@ -447,8 +447,9 @@ class ooc_sol(umbridge.Model):
                 # plt.show()
                 #  return sol_omega, sol_phi, sol_u, sol_v
                 # qoi = np.concatenate([I_all_times_omega[:], I_all_times_phi[:],  I_all_times_u[13::17], I_all_times_u[14::17], I_all_times_v[:]]).tolist() #np.concatenate([sol_u[12:]]).tolist() #np.concatenate([I_all_times_omega[1:-1], I_all_times_phi[1:-1], sol_u[1:-1], I_all_times_v[1:-1]]).tolist()
-                qoi = np.concatenate([ I_all_times_phi[:],  I_all_times_u[13::17], I_all_times_u[14::17]]).tolist()
-                print(qoi.shape())
+                print('cds iniale', I_all_times_u[16::17] )
+                qoi = np.concatenate([ I_all_times_phi[:],  I_all_times_u[0::17],I_all_times_u[1::17],I_all_times_u[13::17], I_all_times_u[14::17]]).tolist()
+                print(len(qoi))
                 return [[qoi] ]
             
         

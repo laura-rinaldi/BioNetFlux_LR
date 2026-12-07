@@ -33,25 +33,25 @@ domain_16_u = "2_constant"
 [boundary_conditions]
 
 [physical_parameters.viscosity]
-nu = 232.12304523262532
-mu = 774.5530066907014
-epsilon = 653.0661054755542
+nu = 200.0
+mu = 700.0
+epsilon = 700.0
 sigma = 0.56
 
 [physical_parameters.reaction]
-a = 9.411243242433509e-5
-c = 4.037292969689937e-6
+a = 0.0005
+c = 1e-6
 
 [physical_parameters.coupling]
-b = 0.00010758282254005233
-d = 4.674993451710504e-6
+b = 0.0005
+d = 1e-6
 
 [physical_parameters.chemotaxis]
 type = "receptor_saturation"
-k1 = 0.41549480417935425
-k2 = 5.358243332133879e-6
+k1 = 0.39
+k2 = 5e-6
 
 [physical_parameters.tumor_suppression]
-m1 = 1.9000000000000002e-11
+m1 = 1.9e-11
 m2 = 0.0001
 m3 = 0.0
